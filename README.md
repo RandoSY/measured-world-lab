@@ -4,6 +4,10 @@ Measured World Lab collects low-cost educational instruments and experiments tha
 
 The governing question is: **what quantity are we trying to observe, how well can we measure it, and is that enough for the purpose?**
 
+## Explore Project Atlas
+
+[Low-cost scientific instruments and measurement exhibits](https://randosy.github.io/project-atlas/atlas/instruments/) — related public exhibits, educational resources and research context. Visit the [Project Atlas homepage](https://randosy.github.io/project-atlas/atlas/) to explore the full open archive.
+
 ## Instrument families
 
 Representative areas include:
